@@ -39,7 +39,6 @@ def build_preprocessor(numeric_features, categorical_features):
 
     numeric_pipeline = Pipeline([
         ("imputer", SimpleImputer(strategy="median")),
-        ("iqr_clipper", IQRClipper(factor=1.5)),
         ("scaler", StandardScaler()),
     ])
 
